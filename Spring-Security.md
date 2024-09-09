@@ -23,7 +23,7 @@
 
 ---
 
-#### PICKME에 스프링 시큐리티 적용하기 ~
+**PICKME에 스프링 시큐리티 적용하기 ~ **
 ### WebSecurityConfig.java 설명
 
 ```java
@@ -182,7 +182,7 @@
 >
 > - **동시적 세션 제어, 세션 고정 보호, 세션 생성 정책 등의 세션의 전반적인 관리를 해주는 필터**
 
-### 세션 고정 보호
+#### 세션 고정 보호
 
 ```java
         http.sessionManagement()
@@ -197,7 +197,7 @@
 > chageSessionId(), migrateSession()은 이전 세션의 설정 값들을 그대로 사용할 수 있지만 newSession()의 경우 새로운 세션을 생성하여 이전 설정 값을 사용하지 못한다.
 > 
 
-### 세션 정책 설정
+#### 세션 정책 설정
 
 ```java
  http.sessionManagement()
