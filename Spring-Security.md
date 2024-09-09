@@ -23,8 +23,7 @@
 
 ---
 
-### PICKME에 스프링 시큐리티 적용하기 ~
-
+#### PICKME에 스프링 시큐리티 적용하기 ~
 ### WebSecurityConfig.java 설명
 
 ```java
