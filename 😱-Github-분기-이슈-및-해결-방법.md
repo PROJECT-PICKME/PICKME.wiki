@@ -59,7 +59,8 @@ $ git stash apply
 - 해당 이슈도 앞의 이슈를 해결하고자 작업할 때 작업하던 폴더를 날리고 새로 clone하여 시도한 적도 있는데 git에서는 이를 다른 팀원이 작업한 것이라 판단하여 똑같은 feat/16 브랜치로 작업하였으나 다른 팀원이 작업한 것이라 판단하여 로컬 브랜치가 원격 브랜치보다 뒤쳐진다고 판단하게 되었다.
 - 이로인해 작업 완료 후 commit - push를 진행하였으나 push 과정에서 아래의 에러가 발생하였다.
 
-![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/045dcbf6-fcc4-489a-a593-b175b20a78f4/5ed50297-de7a-4b32-8be9-eae6656e2ea1/image.png)
+<img width="483" alt="image" src="https://github.com/user-attachments/assets/e1b8d3b4-bb57-47be-8370-de5aa71e4066">
+
 
 - 이를 해결하기 위해 다양한 방법을 찾던 중 3가지 해결방안을 찾았는데 이는 다음과 같다.
     1. git pull로 병합
@@ -77,7 +78,7 @@ $ git stash apply
 - 가장 안전한 방법은 pull이지만 커밋 기록을 깔끔하게 유지하려면 rebase를 추천한다고 되어있는데 여기서 내가 망각한 부분은 개인 리포지토리가 아니라 팀 프로젝트에서 `rebase`를 함부로 사용했다는 점이다.
 - 이후 팀원들이 작업한 파일과 내가 작업한 파일들의 무수한 conflict를 해결하고 이제 되었나 싶었지만 git의 분기를 보는 순간 잘못되었음을 직감하였다…
 
-![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/045dcbf6-fcc4-489a-a593-b175b20a78f4/19462c5a-eade-45c1-99b7-2076082063c8/image.png)
+<img width="485" alt="image" src="https://github.com/user-attachments/assets/f5c7584a-0cad-40e2-beab-b4e23b682482">
 
 - 팀원들이 작업한 내용이 나의 commit으로 분류되어 재나열되고 있었고 개인 리포지토리처럼 단순하게 commit들만 재정렬 하는 작업이란 것을 뒤늦게 알게 되었다.
 - 또한 팀원들 역시 나로인해 pull 받았을 때 무수한 conflict에 시달린다는 것을 알게 되었고 git rebase 작업한 내용을 다시 rebase하기 전으로 돌아가는 작업을 진행하였다.
@@ -87,7 +88,7 @@ $ git stash apply
         - `git reflog` : git이 최근에 이동한 커밋의 히스토리를 출력(checkout까지 모두 포함)
     2. 원하는 commit hash 확인
         
-        ![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/045dcbf6-fcc4-489a-a593-b175b20a78f4/fe1b5ce4-4080-43aa-9aa3-ff5f6d7d99fb/image.png)
+<img width="443" alt="image" src="https://github.com/user-attachments/assets/57f047f1-eb88-4484-855a-1a9f300f18ea">
         
     3. git reset을 사용하여 되돌리기
         - 원하는 commit 버전으로 되돌린다.
