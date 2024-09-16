@@ -90,6 +90,7 @@ $ git stash apply
         
 <img width="443" alt="image" src="https://github.com/user-attachments/assets/57f047f1-eb88-4484-855a-1a9f300f18ea">
         
+    
     3. git reset을 사용하여 되돌리기
         - 원하는 commit 버전으로 되돌린다.
         - `git reset —hrad 12a34bc5`
