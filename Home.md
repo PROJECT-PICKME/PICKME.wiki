@@ -13,3 +13,5 @@
 <h1> 🐸 트러블 슈팅 </h1>
         <li><a href="https://github.com/SYSONE-PICKME/PICKME/wiki/AWS-EC2-freetier-instance%EC%97%90-spring-boot-%EB%B0%B0%ED%8F%AC-%EC%8B%9C-%EB%A9%88%EC%B6%A4-%ED%98%84%EC%83%81"> ❗ AWS EC2 freetier instance에 spring boot 배포 시 멈춤 현상 </a> </li>
     </ul>
+        <li><a href="https://github.com/SYSONE-PICKME/PICKME/wiki/%EC%8A%A4%ED%94%84%EB%A7%81-%EC%8B%9C%ED%81%90%EB%A6%AC%ED%8B%B0-%EB%8F%99%EC%8B%9C-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EC%B0%A8%EB%8B%A8-%EC%95%88%EB%90%98%EB%8A%94-%EB%AC%B8%EC%A0%9C"> ❗ 동시 로그인 차단 안되는 문제 </a> </li>
+    </ul>
