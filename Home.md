@@ -13,7 +13,7 @@
         <li><a href="https://github.com/SYSONE-PICKME/PICKME/wiki/%EA%B0%80%EB%B9%84%EC%95%84-%EB%8F%84%EB%A9%94%EC%9D%B8-%EC%97%B0%EA%B2%B0%ED%95%98%EA%B8%B0"> 🌐 가비아 도메인 연결 </a> </li>
     </ul>
     <ul>
-        <li><a href="https://github.com/SYSONE-PICKME/PICKME/wiki/%EB%B0%B0%EC%86%A1-api-%EC%82%AC%EC%9A%A9-%EB%B2%95">  배송 API 구현 </a> </li>
+        <li><a href="https://github.com/SYSONE-PICKME/PICKME/wiki/%EB%B0%B0%EC%86%A1-api-%EC%82%AC%EC%9A%A9-%EB%B2%95"> 🎀 배송 API 구현 </a> </li>
     </ul>
 
 
